@@ -1,0 +1,5 @@
+{
+  "name": "CA Monk Blog Platform",
+  "description": "A high-performance blog application built with React, TanStack Query, and Tailwind CSS. Features include real-time content fetching, detailed views, and a streamlined blog creation workflow.",
+  "requestFramePermissions": []
+}
